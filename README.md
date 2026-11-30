@@ -1,5 +1,8 @@
 # HarmonicSeries
 
+[![C++ CPU](https://github.com/offshore-studio/HarmonicSeries/actions/workflows/cpp.yml/badge.svg?branch=master)](https://github.com/offshore-studio/HarmonicSeries/actions/workflows/cpp.yml)
+[![Web](https://github.com/offshore-studio/HarmonicSeries/actions/workflows/web.yml/badge.svg?branch=web)](https://github.com/offshore-studio/HarmonicSeries/actions/workflows/web.yml)
+
 **Repository:** [github.com/offshore-studio/HarmonicSeries](https://github.com/offshore-studio/HarmonicSeries)
 
 **Live site:** [https://offshore.studio/harmonic-series/](https://offshore.studio/harmonic-series/)
