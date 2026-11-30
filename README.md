@@ -40,7 +40,6 @@ So this repository is:
 
 See also:
 
-- `docs/project-review-and-sum40-plan.md` — review and roadmap
 - `docs/gpu-cuda.md` — CUDA design and archived experiment notes
 
 ## Web dashboard
@@ -119,7 +118,7 @@ Open `HarmonicSeries.sln` and build `Release|x64`. Linux `Makefile` is the maint
 | `--verify-window W` | Direct-sum check `n±W` after estimate |
 | `--cuda-device ID` | GPU index (default: `0`) |
 | `--quiet` | Suppress per-chunk lines |
-| `--sum-mode` | `accurate` \| `standard` \| `fast` \| `adaptive` (default) |
+| `--sum-mode` | `accurate` \| `standard` \| `fast` \| `adaptive` (CPU default) \| `turbo` (CUDA default) |
 | `--poc-report` | Print GPUs/day estimate for sum=40 |
 | `--validate-range N` | Compare modes on `[1..N]` and exit |
 | `--no-progress` | Disable CPU progress thread |

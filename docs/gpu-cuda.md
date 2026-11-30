@@ -58,8 +58,8 @@ If `opencl-nvidia` fails to download, sync mirrors or install CUDA from [NVIDIA]
 
 - **Ping-pong partial buffers** — no full struct copy per term (`harmonic_core.hpp`)
 - **`MAX_PARTIALS = 64`** — better GPU occupancy
-- **`__launch_bounds__(256, 4)`** on the CUDA kernel
-- **CUDA defaults** — `4096` threads, `156250` chunk size when flags omitted
+- **`__launch_bounds__(256, 2)`** on the CUDA kernel
+- **CUDA defaults** — `8192` threads, `156250` chunk size, `turbo` sum-mode when flags omitted
 - **`--quiet`** — skips thousands of chunk log lines
 - **`make FAST_MATH=1`** — optional `nvcc --use_fast_math`
 
