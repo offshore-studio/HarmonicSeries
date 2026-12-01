@@ -116,7 +116,7 @@ Open `HarmonicSeries.sln` and build `Release|x64`. Linux `Makefile` is the maint
 |--------|-------------|
 | `--backend cpu\|cuda\|estimate` | Execution mode (default: `cpu`) |
 | `--chunk-size N` | Terms per chunk (CPU default: `1e8`, CUDA default: `156250`) |
-| `--threads N` | Workers (CPU: HW cores, CUDA default: `4096`) |
+| `--threads N` | Workers (CPU: HW cores, CUDA default: `8192`) |
 | `--target S` | Target sum for estimate mode (default: `40`) |
 | `--verify-window W` | Direct-sum check `n±W` after estimate |
 | `--cuda-device ID` | GPU index (default: `0`) |
