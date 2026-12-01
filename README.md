@@ -141,7 +141,7 @@ See `docs/distributed-two-machines.md` and `scripts/distributed_run.sh`.
 ## Project layout
 
 - `HarmonicSeries/main.cpp` — entry point
-- `docs/archive/backup.cpp` — archived 2015 experiments (not built)
+- `docs/archive/` — historical notes and early experiments (not maintained)
 - `HarmonicSeries.sln`, `HarmonicSeries/*.vcxproj` — Visual Studio
 - `See it in action/` — screenshots
 

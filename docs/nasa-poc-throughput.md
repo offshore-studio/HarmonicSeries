@@ -21,13 +21,15 @@ This project is a **proof-of-concept** for how extreme summation workloads map t
 ./harmonic_series --backend cuda --sum-mode accurate --quiet
 ./harmonic_series --backend cuda --sum-mode standard --quiet
 ./harmonic_series --backend cuda --sum-mode fast --quiet
-./harmonic_series --backend cuda --sum-mode adaptive --quiet --poc-report
+./harmonic_series --backend cuda --sum-mode adaptive --quiet
+./harmonic_series --backend cuda --sum-mode turbo --quiet --poc-report
 ```
 
 - **accurate** — reference (div + compensated)
 - **standard** — recurrence + compensated (recommended reference without div)
 - **fast** — recurrence + Kahan (benchmarks; validate error for your **n**)
-- **adaptive** — default for large-index POC toward sum 40
+- **adaptive** — CPU default; compensated for `i < 10⁶`, Kahan above
+- **turbo** — CUDA default; split head + unrolled tail kernel (best throughput toward huge **n**)
 
 ## POC scaling report
 
@@ -35,7 +37,7 @@ After any CPU/CUDA run:
 
 ```bash
 ./harmonic_series --backend cuda --threads 4096 --chunk-size 50000000 \
-  --sum-mode adaptive --quiet --poc-report
+  --sum-mode turbo --quiet --poc-report
 ```
 
 Prints estimated **GPUs for 1 day** and rough cloud cost from measured terms/s.
